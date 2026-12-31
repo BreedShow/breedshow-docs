@@ -20,6 +20,9 @@ This repository contains practical product documentation, not the source code of
 | Build a dog breeder's website | [Kennel website](en/kennel-website.md) |
 | Connect live animal and litter catalogues to an existing website | [Website widgets](en/breeder-widgets.md) |
 | Find a pedigree kitten or puppy | [Finding a pet](en/find-a-pet.md) |
+| Understand how Breed Show works | [Platform business model](en/platform-business-model.md) |
+| Understand animal records and sales listings | [Unified animal records](en/animal-records.md) |
+| Understand record moderation | [Animal card moderation](en/animal-card-moderation.md) |
 
 ## Public examples
 
@@ -34,5 +37,6 @@ This repository contains practical product documentation, not the source code of
 - [Breeder websites](https://breed.show/website/site)
 - [Marketplace](https://breed.show/marketplace)
 - [Company information](https://breed.show/info/company)
+- [Official legal documents](https://breed.show/legal)
 
 Digital pedigree records are informational and do not replace pedigree certificates or registration documents issued by the relevant breeding organisation. Features, tariffs and interfaces may change; verify current terms on the official platform. For questions or corrections: info@breed.show.
