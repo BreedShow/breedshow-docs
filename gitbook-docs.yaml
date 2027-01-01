@@ -1,0 +1,20 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: Breed Show Docs
+  structure:
+    - type: space
+      key: space-english
+      title: English
+      path: en
+      default: true
+      content:
+        directory: ./en
+        language: en
+    - type: space
+      key: space-russian
+      title: Русский
+      path: ru
+      content:
+        directory: ./ru
+        language: ru
